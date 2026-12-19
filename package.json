@@ -1,0 +1,8 @@
+{
+  "name": "kto-jest-lepszy",
+  "version": "1.0.0",
+  "description": "Ślepe porównanie piłkarzy z TOP 5 lig na danych FotMob",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
